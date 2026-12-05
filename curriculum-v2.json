@@ -1,0 +1,2296 @@
+[
+  {
+    "id": "basics",
+    "ar": "البداية من الصفر",
+    "es": "Primeros pasos",
+    "icon": "chat",
+    "lessons": [
+      {
+        "id": "hello",
+        "ar": "التحية والوداع",
+        "es": "Saludos",
+        "icon": "chat",
+        "note": "Hola كتصلح فمواقف كثيرة، و Buenos días فالصباح.",
+        "items": [
+          [
+            "Hola",
+            "سلام",
+            "chat"
+          ],
+          [
+            "Buenos días",
+            "صباح الخير",
+            "sun"
+          ],
+          [
+            "Buenas tardes",
+            "مساء الخير",
+            "sun"
+          ],
+          [
+            "Buenas noches",
+            "تصبح على خير / مساء الخير فالليل",
+            "moon"
+          ],
+          [
+            "¿Qué tal?",
+            "كيف داير؟",
+            "chat"
+          ],
+          [
+            "Bien, gracias",
+            "بخير شكراً",
+            "chat"
+          ],
+          [
+            "¿Y tú?",
+            "ونتا؟",
+            "person"
+          ],
+          [
+            "Hasta luego",
+            "حتى من بعد",
+            "chat"
+          ],
+          [
+            "Adiós",
+            "بالسلامة",
+            "chat"
+          ]
+        ],
+        "dialog": [
+          [
+            "Hola, ¿qué tal?",
+            "سلام، كيف داير؟"
+          ],
+          [
+            "Bien, gracias. ¿Y tú?",
+            "بخير شكراً، ونتا؟"
+          ],
+          [
+            "Muy bien. Hasta luego.",
+            "مزيان بزاف، حتى من بعد."
+          ]
+        ]
+      },
+      {
+        "id": "intro",
+        "ar": "التعريف بالنفس",
+        "es": "Presentarse",
+        "icon": "person",
+        "note": "Me llamo للسميّة، Soy de للأصل، Vivo en للسكن.",
+        "items": [
+          [
+            "Me llamo Sara",
+            "سميتي سارة",
+            "person"
+          ],
+          [
+            "¿Cómo te llamas?",
+            "شنو سميتك؟",
+            "person"
+          ],
+          [
+            "Soy de Marruecos",
+            "أنا من المغرب",
+            "globe"
+          ],
+          [
+            "Vivo en España",
+            "كنسكن فإسبانيا",
+            "home"
+          ],
+          [
+            "¿De dónde eres?",
+            "منين نتا؟",
+            "globe"
+          ],
+          [
+            "¿Dónde vives?",
+            "فين ساكن؟",
+            "home"
+          ],
+          [
+            "Tengo veinte años",
+            "عندي عشرين عام",
+            "person"
+          ],
+          [
+            "Mucho gusto",
+            "متشرف بمعرفتك",
+            "chat"
+          ]
+        ],
+        "dialog": [
+          [
+            "¿Cómo te llamas?",
+            "شنو سميتك؟"
+          ],
+          [
+            "Me llamo Sara. Soy de Marruecos.",
+            "سميتي سارة، أنا من المغرب."
+          ],
+          [
+            "Mucho gusto.",
+            "متشرف بمعرفتك."
+          ]
+        ]
+      },
+      {
+        "id": "sounds",
+        "ar": "النطق والحروف",
+        "es": "Pronunciación",
+        "icon": "audio",
+        "note": "h ساكتة، j قريبة للخاء، ñ بحال ني. فإسبانيا بزاف كينطقو z و c قبل e/i بحال ث، ونطق س صحيح حتى هو.",
+        "items": [
+          [
+            "a, e, i, o, u",
+            "الحروف المتحركة الخمسة",
+            "audio"
+          ],
+          [
+            "Hola",
+            "سلام (h ساكتة)",
+            "chat"
+          ],
+          [
+            "El niño",
+            "الطفل (ñ)",
+            "person"
+          ],
+          [
+            "El jamón",
+            "لحم الخنزير المقدد (j)",
+            "food"
+          ],
+          [
+            "La casa",
+            "الدار (c قبل a)",
+            "home"
+          ],
+          [
+            "El cine",
+            "السينما (c قبل i)",
+            "screen"
+          ],
+          [
+            "La lluvia",
+            "الشتا (ll)",
+            "cloud"
+          ],
+          [
+            "La guitarra",
+            "القيثارة (gui)",
+            "audio"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "help",
+        "ar": "ملي ما تفهمش",
+        "es": "Pedir ayuda",
+        "icon": "chat",
+        "note": "No قبل الفعل للنفي. ¿Puede...? سؤال مؤدب.",
+        "items": [
+          [
+            "No entiendo",
+            "ما فهمتش",
+            "chat"
+          ],
+          [
+            "¿Puede repetir?",
+            "واش تقدر تعاود؟",
+            "audio"
+          ],
+          [
+            "Más despacio, por favor",
+            "بشوية عافاك",
+            "audio"
+          ],
+          [
+            "¿Qué significa?",
+            "شنو كتعني؟",
+            "chat"
+          ],
+          [
+            "¿Cómo se dice en español?",
+            "كيفاش كنقولو بالإسبانية؟",
+            "chat"
+          ],
+          [
+            "Necesito ayuda",
+            "محتاج المساعدة",
+            "person"
+          ],
+          [
+            "Perdone",
+            "سمح لي (بأدب)",
+            "chat"
+          ],
+          [
+            "No hablo mucho español",
+            "ما كنهضرش الإسبانية بزاف",
+            "chat"
+          ]
+        ],
+        "dialog": [
+          [
+            "¿Tiene cita?",
+            "واش عندك موعد؟"
+          ],
+          [
+            "No entiendo. ¿Puede repetir?",
+            "ما فهمتش، واش تقدر تعاود؟"
+          ],
+          [
+            "Sí, claro.",
+            "آه، بطبيعة الحال."
+          ]
+        ]
+      },
+      {
+        "id": "numbers",
+        "ar": "الأعداد من 0 حتى 20",
+        "es": "Números",
+        "icon": "numbers",
+        "note": "سمع الأعداد وعاودهم بصوتك. الأعداد مهمة فالثمن والوقت.",
+        "items": [
+          [
+            "cero",
+            "صفر",
+            "n0"
+          ],
+          [
+            "uno",
+            "واحد",
+            "n1"
+          ],
+          [
+            "dos",
+            "جوج",
+            "n2"
+          ],
+          [
+            "tres",
+            "ثلاثة",
+            "n3"
+          ],
+          [
+            "cuatro",
+            "ربعة",
+            "n4"
+          ],
+          [
+            "cinco",
+            "خمسة",
+            "n5"
+          ],
+          [
+            "seis",
+            "ستة",
+            "n6"
+          ],
+          [
+            "siete",
+            "سبعة",
+            "n7"
+          ],
+          [
+            "ocho",
+            "تمانية",
+            "n8"
+          ],
+          [
+            "nueve",
+            "تسعود",
+            "n9"
+          ],
+          [
+            "diez",
+            "عشرة",
+            "n10"
+          ],
+          [
+            "once",
+            "حداش",
+            "n11"
+          ],
+          [
+            "doce",
+            "طناش",
+            "n12"
+          ],
+          [
+            "trece",
+            "تلتاش",
+            "n13"
+          ],
+          [
+            "catorce",
+            "ربعطاش",
+            "n14"
+          ],
+          [
+            "quince",
+            "خمسطاش",
+            "n15"
+          ],
+          [
+            "dieciséis",
+            "سطاش",
+            "n16"
+          ],
+          [
+            "diecisiete",
+            "سبعطاش",
+            "n17"
+          ],
+          [
+            "dieciocho",
+            "تمنطاش",
+            "n18"
+          ],
+          [
+            "diecinueve",
+            "تسعطاش",
+            "n19"
+          ],
+          [
+            "veinte",
+            "عشرين",
+            "n20"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "questions",
+        "ar": "الأسئلة الأساسية",
+        "es": "Preguntas básicas",
+        "icon": "chat",
+        "note": "Qué شنو، quién شكون، dónde فين، cuándo فوقاش، cuánto شحال، cómo كيفاش.",
+        "items": [
+          [
+            "¿Qué es esto?",
+            "شنو هادي؟",
+            "chat"
+          ],
+          [
+            "¿Quién es?",
+            "شكون هادا؟",
+            "person"
+          ],
+          [
+            "¿Dónde está?",
+            "فين كاين؟",
+            "pin"
+          ],
+          [
+            "¿Cuándo?",
+            "فوقاش؟",
+            "clock"
+          ],
+          [
+            "¿Cuánto cuesta?",
+            "بشحال؟",
+            "money"
+          ],
+          [
+            "¿Cómo funciona?",
+            "كيفاش كيخدم؟",
+            "chat"
+          ],
+          [
+            "¿Por qué?",
+            "علاش؟",
+            "chat"
+          ],
+          [
+            "¿Hay...?",
+            "واش كاين...؟",
+            "chat"
+          ]
+        ],
+        "dialog": []
+      }
+    ]
+  },
+  {
+    "id": "daily",
+    "ar": "الحياة اليومية",
+    "es": "Vida diaria",
+    "icon": "home",
+    "lessons": [
+      {
+        "id": "family",
+        "ar": "العائلة والناس",
+        "es": "La familia",
+        "icon": "person",
+        "note": "Mi كتدل على ديالي، tu ديالك. Tengo = عندي.",
+        "items": [
+          [
+            "Mi madre",
+            "مي",
+            "person"
+          ],
+          [
+            "Mi padre",
+            "با",
+            "person"
+          ],
+          [
+            "Mi hermano",
+            "خويا",
+            "person"
+          ],
+          [
+            "Mi hermana",
+            "ختي",
+            "person"
+          ],
+          [
+            "Mi hijo",
+            "ولدي",
+            "person"
+          ],
+          [
+            "Mi hija",
+            "بنتي",
+            "person"
+          ],
+          [
+            "Tengo dos hijos",
+            "عندي جوج ديال الولاد",
+            "person"
+          ],
+          [
+            "¿Tienes hermanos?",
+            "واش عندك خوت؟",
+            "person"
+          ],
+          [
+            "Estoy casado / casada",
+            "أنا مزوج / مزوجة",
+            "person"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "house",
+        "ar": "فالدار",
+        "es": "La casa",
+        "icon": "home",
+        "note": "El و la أدوات التعريف. تعلم الاسم معاهم.",
+        "items": [
+          [
+            "La puerta",
+            "الباب",
+            "door"
+          ],
+          [
+            "La ventana",
+            "الشرجم",
+            "window"
+          ],
+          [
+            "La mesa",
+            "الطبلة",
+            "table"
+          ],
+          [
+            "La silla",
+            "الكرسي",
+            "chair"
+          ],
+          [
+            "La cama",
+            "الناموسية",
+            "bed"
+          ],
+          [
+            "La cocina",
+            "الكوزينة",
+            "home"
+          ],
+          [
+            "El baño",
+            "بيت الما",
+            "home"
+          ],
+          [
+            "El frigorífico",
+            "الثلاجة",
+            "fridge"
+          ],
+          [
+            "La llave",
+            "الساروت",
+            "key"
+          ],
+          [
+            "¿Dónde está la llave?",
+            "فين الساروت؟",
+            "key"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "routine",
+        "ar": "الروتين اليومي",
+        "es": "Rutina diaria",
+        "icon": "clock",
+        "note": "فعل يومي مع الوقت: Me levanto a las siete.",
+        "items": [
+          [
+            "Me levanto temprano",
+            "كنفيق بكري",
+            "sun"
+          ],
+          [
+            "Me ducho",
+            "كنستحم",
+            "water"
+          ],
+          [
+            "Desayuno",
+            "كنفطر",
+            "coffee"
+          ],
+          [
+            "Voy al trabajo",
+            "كنمشي للخدمة",
+            "work"
+          ],
+          [
+            "Como a las dos",
+            "كنتغدى مع الجوج",
+            "food"
+          ],
+          [
+            "Vuelvo a casa",
+            "كنرجع للدار",
+            "home"
+          ],
+          [
+            "Ceno",
+            "كنتعشى",
+            "food"
+          ],
+          [
+            "Me acuesto",
+            "كنمشي نعس",
+            "bed"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "time",
+        "ar": "الساعة والمواعيد",
+        "es": "Horas y fechas",
+        "icon": "clock",
+        "note": "A la una للواحدة، a las dos للجوج وما فوق. Hoy اليوم، mañana غدا.",
+        "items": [
+          [
+            "¿Qué hora es?",
+            "شحال فالساعة؟",
+            "clock"
+          ],
+          [
+            "Es la una",
+            "الواحدة",
+            "clock"
+          ],
+          [
+            "Son las dos",
+            "الجوج",
+            "clock"
+          ],
+          [
+            "Son las tres y media",
+            "الثلاثة ونص",
+            "clock"
+          ],
+          [
+            "Hoy",
+            "اليوم",
+            "calendar"
+          ],
+          [
+            "Mañana",
+            "غدا",
+            "calendar"
+          ],
+          [
+            "Ayer",
+            "البارح",
+            "calendar"
+          ],
+          [
+            "Tengo cita",
+            "عندي موعد",
+            "calendar"
+          ],
+          [
+            "¿A qué hora?",
+            "مع شحال؟",
+            "clock"
+          ],
+          [
+            "El lunes",
+            "نهار الاثنين",
+            "calendar"
+          ]
+        ],
+        "dialog": []
+      }
+    ]
+  },
+  {
+    "id": "shop",
+    "ar": "السوبرمارشي والتسوق",
+    "es": "El supermercado",
+    "icon": "cart",
+    "lessons": [
+      {
+        "id": "shopping",
+        "ar": "عند الدخول للمحل",
+        "es": "Encontrar productos",
+        "icon": "cart",
+        "note": "¿Dónde está...? للسؤال على مكان شيء مفرد. ¿Dónde están...? للجمع.",
+        "items": [
+          [
+            "El supermercado",
+            "السوبرمارشي",
+            "shop"
+          ],
+          [
+            "El carrito",
+            "الكروسة",
+            "cart"
+          ],
+          [
+            "La cesta",
+            "القفة",
+            "basket"
+          ],
+          [
+            "El pasillo",
+            "الممر",
+            "aisle"
+          ],
+          [
+            "La sección",
+            "القسم",
+            "aisle"
+          ],
+          [
+            "¿Dónde está el arroz?",
+            "فين كاين الروز؟",
+            "rice"
+          ],
+          [
+            "¿Dónde están los huevos?",
+            "فين كاينين البيض؟",
+            "egg"
+          ],
+          [
+            "No encuentro la leche",
+            "ما لقيتش الحليب",
+            "milk"
+          ],
+          [
+            "¿Hay aceite?",
+            "واش كاين الزيت؟",
+            "oil"
+          ],
+          [
+            "¿Me puede ayudar?",
+            "واش تقدر تعاوني؟",
+            "chat"
+          ]
+        ],
+        "dialog": [
+          [
+            "Perdone, ¿dónde está el arroz?",
+            "سمح لي، فين الروز؟"
+          ],
+          [
+            "En el pasillo tres.",
+            "فالممر الثالث."
+          ],
+          [
+            "Muchas gracias.",
+            "شكراً بزاف."
+          ]
+        ]
+      },
+      {
+        "id": "fruit",
+        "ar": "الفواكه",
+        "es": "Frutas",
+        "icon": "apple",
+        "note": "Los / las للجمع. تعلم المفرد والجمع تدريجياً.",
+        "items": [
+          [
+            "La manzana",
+            "التفاحة",
+            "apple"
+          ],
+          [
+            "El plátano",
+            "البانان",
+            "banana"
+          ],
+          [
+            "La naranja",
+            "البرتقالة",
+            "orange"
+          ],
+          [
+            "La pera",
+            "البوعويدة",
+            "pear"
+          ],
+          [
+            "La fresa",
+            "الفريز",
+            "berry"
+          ],
+          [
+            "La uva",
+            "العنب",
+            "grapes"
+          ],
+          [
+            "La sandía",
+            "الدلاح",
+            "melon"
+          ],
+          [
+            "El limón",
+            "الحامض",
+            "lemon"
+          ],
+          [
+            "El melocotón",
+            "الخوخ",
+            "peach"
+          ],
+          [
+            "El aguacate",
+            "الأفوكا",
+            "avocado"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "veg",
+        "ar": "الخضر",
+        "es": "Verduras",
+        "icon": "carrot",
+        "note": "Quiero + اسم الحاجة. تقدر تزيد الكمية من بعد.",
+        "items": [
+          [
+            "El tomate",
+            "مطيشة",
+            "tomato"
+          ],
+          [
+            "La patata",
+            "البطاطا",
+            "potato"
+          ],
+          [
+            "La cebolla",
+            "البصلة",
+            "onion"
+          ],
+          [
+            "La zanahoria",
+            "الخيزو",
+            "carrot"
+          ],
+          [
+            "El pimiento",
+            "الفلفلة",
+            "pepper"
+          ],
+          [
+            "La lechuga",
+            "الخس",
+            "lettuce"
+          ],
+          [
+            "El pepino",
+            "الخيار",
+            "cucumber"
+          ],
+          [
+            "El ajo",
+            "الثومة",
+            "garlic"
+          ],
+          [
+            "El calabacín",
+            "القرعة الخضرا",
+            "cucumber"
+          ],
+          [
+            "La berenjena",
+            "الدنجال",
+            "eggplant"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "bakery",
+        "ar": "المخبزة والحبوب",
+        "es": "Panadería y despensa",
+        "icon": "bread",
+        "note": "Un / una = واحد / وحدة. El arroz اسم ما كنعدوش مباشرة.",
+        "items": [
+          [
+            "El pan",
+            "الخبز",
+            "bread"
+          ],
+          [
+            "Una barra de pan",
+            "خبزة طويلة",
+            "bread"
+          ],
+          [
+            "La harina",
+            "الدقيق",
+            "bag"
+          ],
+          [
+            "El arroz",
+            "الروز",
+            "rice"
+          ],
+          [
+            "La pasta",
+            "العجائن",
+            "pasta"
+          ],
+          [
+            "El azúcar",
+            "السكر",
+            "bag"
+          ],
+          [
+            "La sal",
+            "الملحة",
+            "bag"
+          ],
+          [
+            "Las lentejas",
+            "العدس",
+            "beans"
+          ],
+          [
+            "Los garbanzos",
+            "الحمص",
+            "beans"
+          ],
+          [
+            "El aceite de oliva",
+            "زيت العود",
+            "oil"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "dairy",
+        "ar": "الحليب ومشتقاته",
+        "es": "Lácteos y huevos",
+        "icon": "milk",
+        "note": "Con = مع، sin = بلا. Sin lactosa بلا لاكتوز.",
+        "items": [
+          [
+            "La leche",
+            "الحليب",
+            "milk"
+          ],
+          [
+            "El yogur",
+            "الياغورت",
+            "yogurt"
+          ],
+          [
+            "El queso",
+            "الفرماج",
+            "cheese"
+          ],
+          [
+            "La mantequilla",
+            "الزبدة",
+            "butter"
+          ],
+          [
+            "Los huevos",
+            "البيض",
+            "egg"
+          ],
+          [
+            "La nata",
+            "الكريمة",
+            "milk"
+          ],
+          [
+            "La leche entera",
+            "الحليب كامل الدسم",
+            "milk"
+          ],
+          [
+            "La leche desnatada",
+            "الحليب منزوع الدسم",
+            "milk"
+          ],
+          [
+            "Sin lactosa",
+            "بلا لاكتوز",
+            "milk"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "meat",
+        "ar": "اللحم والحوت",
+        "es": "Carnicería y pescadería",
+        "icon": "fish",
+        "note": "De pollo = ديال الدجاج. Sin cerdo = بلا لحم الخنزير.",
+        "items": [
+          [
+            "El pollo",
+            "الدجاج",
+            "chicken"
+          ],
+          [
+            "La ternera",
+            "لحم العجل",
+            "meat"
+          ],
+          [
+            "El cordero",
+            "لحم الغنمي",
+            "meat"
+          ],
+          [
+            "El cerdo",
+            "لحم الخنزير",
+            "meat"
+          ],
+          [
+            "El pescado",
+            "الحوت",
+            "fish"
+          ],
+          [
+            "Las sardinas",
+            "السردين",
+            "fish"
+          ],
+          [
+            "El atún",
+            "الطون",
+            "fish"
+          ],
+          [
+            "La carne picada",
+            "الكفتة",
+            "meat"
+          ],
+          [
+            "¿Lleva cerdo?",
+            "واش فيه لحم الخنزير؟",
+            "chat"
+          ],
+          [
+            "¿Es halal?",
+            "واش حلال؟",
+            "chat"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "drinks",
+        "ar": "المشروبات والمواد المنزلية",
+        "es": "Bebidas y limpieza",
+        "icon": "water",
+        "note": "Una botella de = قرعة ديال. Un paquete de = باكية ديال.",
+        "items": [
+          [
+            "El agua",
+            "الما",
+            "water"
+          ],
+          [
+            "El zumo",
+            "العصير",
+            "juice"
+          ],
+          [
+            "El café",
+            "القهوة",
+            "coffee"
+          ],
+          [
+            "El té",
+            "أتاي",
+            "coffee"
+          ],
+          [
+            "El detergente",
+            "مسحوق / سائل الغسيل",
+            "soap"
+          ],
+          [
+            "El jabón",
+            "الصابون",
+            "soap"
+          ],
+          [
+            "El papel higiénico",
+            "ورق المرحاض",
+            "paper"
+          ],
+          [
+            "Las bolsas de basura",
+            "ميكات الزبل",
+            "bag"
+          ],
+          [
+            "La lejía",
+            "جافيل",
+            "bottle"
+          ],
+          [
+            "El champú",
+            "الشامبوان",
+            "bottle"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "quantity",
+        "ar": "الكميات والميزان",
+        "es": "Cantidades y peso",
+        "icon": "scale",
+        "note": "Un kilo de + المنتوج. Medio kilo = نص كيلو. Un litro = لتر.",
+        "items": [
+          [
+            "Un kilo de tomates",
+            "كيلو مطيشة",
+            "tomato"
+          ],
+          [
+            "Medio kilo de manzanas",
+            "نص كيلو تفاح",
+            "apple"
+          ],
+          [
+            "Doscientos gramos de queso",
+            "مئتين غرام فرماج",
+            "cheese"
+          ],
+          [
+            "Un litro de leche",
+            "لتر حليب",
+            "milk"
+          ],
+          [
+            "Una botella de agua",
+            "قرعة دالما",
+            "water"
+          ],
+          [
+            "Una docena de huevos",
+            "دزينة بيض",
+            "egg"
+          ],
+          [
+            "Un paquete de arroz",
+            "باكية روز",
+            "rice"
+          ],
+          [
+            "¿Lo puede pesar?",
+            "واش تقدر توزنو؟",
+            "scale"
+          ],
+          [
+            "¿Dónde está la báscula?",
+            "فين الميزان؟",
+            "scale"
+          ],
+          [
+            "Es suficiente, gracias",
+            "باراكا شكراً",
+            "chat"
+          ]
+        ],
+        "dialog": [
+          [
+            "¿Cuánto quiere?",
+            "شحال بغيتي؟"
+          ],
+          [
+            "Medio kilo de tomates, por favor.",
+            "نص كيلو مطيشة عافاك."
+          ],
+          [
+            "Muy bien.",
+            "مزيان."
+          ]
+        ]
+      },
+      {
+        "id": "price",
+        "ar": "الأثمنة والعروض",
+        "es": "Precios y ofertas",
+        "icon": "money",
+        "note": "Cuesta للمفرد، cuestan للجمع. Por kilo = للكيلو.",
+        "items": [
+          [
+            "¿Cuánto cuesta esto?",
+            "بشحال هادي؟",
+            "money"
+          ],
+          [
+            "¿Cuánto cuestan las manzanas?",
+            "بشحال التفاح؟",
+            "apple"
+          ],
+          [
+            "¿Es el precio por kilo?",
+            "واش الثمن للكيلو؟",
+            "scale"
+          ],
+          [
+            "Está de oferta",
+            "كاين عليه عرض",
+            "tag"
+          ],
+          [
+            "Hay un descuento",
+            "كاين تخفيض",
+            "tag"
+          ],
+          [
+            "Es demasiado caro",
+            "غالي بزاف",
+            "money"
+          ],
+          [
+            "¿Hay uno más barato?",
+            "واش كاين شي واحد رخيص كثر؟",
+            "money"
+          ],
+          [
+            "Dos euros con cincuenta",
+            "جوج أورو وخمسين سنتيم",
+            "money"
+          ],
+          [
+            "¿Cuál es la fecha de caducidad?",
+            "شنو تاريخ انتهاء الصلاحية؟",
+            "calendar"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "checkout",
+        "ar": "عند الكاشيير",
+        "es": "En la caja",
+        "icon": "card",
+        "note": "Pago con tarjeta بالكارطة، en efectivo بالكاش. El ticket هو الوصل.",
+        "items": [
+          [
+            "¿Dónde está la caja?",
+            "فين الكاشي؟",
+            "card"
+          ],
+          [
+            "¿Quiere una bolsa?",
+            "واش بغيتي ميكة؟",
+            "bag"
+          ],
+          [
+            "Una bolsa, por favor",
+            "ميكة عافاك",
+            "bag"
+          ],
+          [
+            "No necesito bolsa",
+            "ما محتاجش ميكة",
+            "bag"
+          ],
+          [
+            "Pago con tarjeta",
+            "كنخلص بالكارطة",
+            "card"
+          ],
+          [
+            "Pago en efectivo",
+            "كنخلص بالكاش",
+            "money"
+          ],
+          [
+            "¿Tiene cambio?",
+            "واش عندك الصرف؟",
+            "money"
+          ],
+          [
+            "El ticket, por favor",
+            "الوصل عافاك",
+            "receipt"
+          ],
+          [
+            "Creo que hay un error",
+            "كنظن كاين غلط",
+            "receipt"
+          ],
+          [
+            "¿Puedo devolverlo?",
+            "واش نقدر نرجعو؟",
+            "bag"
+          ]
+        ],
+        "dialog": [
+          [
+            "¿Quiere una bolsa?",
+            "واش بغيتي ميكة؟"
+          ],
+          [
+            "Sí, una, por favor. Pago con tarjeta.",
+            "آه وحدة عافاك، نخلص بالكارطة."
+          ],
+          [
+            "Aquí tiene el ticket.",
+            "ها هو الوصل."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "food",
+    "ar": "القهوة والمطعم",
+    "es": "Cafetería y restaurante",
+    "icon": "coffee",
+    "lessons": [
+      {
+        "id": "menu",
+        "ar": "فهم المينيو",
+        "es": "La carta",
+        "icon": "food",
+        "note": "Para mí... طريقة طبيعية فالطلب. Quiero + اسم أو فعل.",
+        "items": [
+          [
+            "La carta",
+            "المينيو",
+            "menu"
+          ],
+          [
+            "El desayuno",
+            "الفطور",
+            "coffee"
+          ],
+          [
+            "La comida",
+            "الغدا",
+            "food"
+          ],
+          [
+            "La cena",
+            "العشا",
+            "food"
+          ],
+          [
+            "La ensalada",
+            "السلطة",
+            "lettuce"
+          ],
+          [
+            "La sopa",
+            "الشوربة",
+            "bowl"
+          ],
+          [
+            "El bocadillo",
+            "ساندويتش",
+            "bread"
+          ],
+          [
+            "La tortilla",
+            "الطورطيا الإسبانية",
+            "food"
+          ],
+          [
+            "El postre",
+            "التحلية",
+            "food"
+          ],
+          [
+            "Un café con leche",
+            "قهوة بالحليب",
+            "coffee"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "order",
+        "ar": "كيفاش تطلب",
+        "es": "Pedir comida",
+        "icon": "menu",
+        "note": "Quiero و Me gustaría كيعبروا على الرغبة. Por favor للأدب.",
+        "items": [
+          [
+            "Una mesa para dos",
+            "طبلة لجوج",
+            "table"
+          ],
+          [
+            "La carta, por favor",
+            "المينيو عافاك",
+            "menu"
+          ],
+          [
+            "Quiero un café",
+            "بغيت قهوة",
+            "coffee"
+          ],
+          [
+            "Para mí, una tortilla",
+            "بالنسبة ليا طورطيا",
+            "food"
+          ],
+          [
+            "Un vaso de agua",
+            "كاس دالما",
+            "water"
+          ],
+          [
+            "Sin azúcar, por favor",
+            "بلا سكر عافاك",
+            "coffee"
+          ],
+          [
+            "¿Qué recomienda?",
+            "بشنو كتنصح؟",
+            "chat"
+          ],
+          [
+            "¿Está picante?",
+            "واش حار؟",
+            "pepper"
+          ]
+        ],
+        "dialog": [
+          [
+            "¿Qué desea tomar?",
+            "شنو بغيتي تشرب؟"
+          ],
+          [
+            "Un café con leche, sin azúcar.",
+            "قهوة بالحليب بلا سكر."
+          ],
+          [
+            "Muy bien.",
+            "مزيان."
+          ]
+        ]
+      },
+      {
+        "id": "restaurant",
+        "ar": "الحساسية والحساب",
+        "es": "Ingredientes y cuenta",
+        "icon": "receipt",
+        "note": "Tengo alergia a... إذا عندك حساسية. Sin ماشي ضمانة ضد التلوث المتبادل؛ وضح الحساسية.",
+        "items": [
+          [
+            "¿Lleva carne?",
+            "واش فيه اللحم؟",
+            "meat"
+          ],
+          [
+            "¿Lleva alcohol?",
+            "واش فيه الكحول؟",
+            "bottle"
+          ],
+          [
+            "Tengo alergia a los frutos secos",
+            "عندي حساسية من المكسرات",
+            "food"
+          ],
+          [
+            "Soy vegetariano / vegetariana",
+            "أنا نباتي / نباتية",
+            "lettuce"
+          ],
+          [
+            "Está muy rico",
+            "بنين بزاف",
+            "food"
+          ],
+          [
+            "La cuenta, por favor",
+            "الحساب عافاك",
+            "receipt"
+          ],
+          [
+            "¿Podemos pagar por separado?",
+            "واش نخلصو كل واحد بوحدو؟",
+            "money"
+          ],
+          [
+            "Para llevar, por favor",
+            "باش ناخدو معايا عافاك",
+            "bag"
+          ]
+        ],
+        "dialog": []
+      }
+    ]
+  },
+  {
+    "id": "travel",
+    "ar": "الشارع والمواصلات",
+    "es": "La calle y el transporte",
+    "icon": "bus",
+    "lessons": [
+      {
+        "id": "direction",
+        "ar": "السؤال على الطريق",
+        "es": "Orientarse",
+        "icon": "pin",
+        "note": "A la derecha ليمن، a la izquierda ليسر، todo recto نيشان.",
+        "items": [
+          [
+            "La calle",
+            "الزنقة",
+            "road"
+          ],
+          [
+            "La plaza",
+            "الساحة",
+            "pin"
+          ],
+          [
+            "La estación",
+            "المحطة",
+            "train"
+          ],
+          [
+            "¿Dónde está la estación?",
+            "فين كاينة المحطة؟",
+            "train"
+          ],
+          [
+            "A la derecha",
+            "على اليمين",
+            "right"
+          ],
+          [
+            "A la izquierda",
+            "على اليسار",
+            "left"
+          ],
+          [
+            "Todo recto",
+            "نيشان",
+            "straight"
+          ],
+          [
+            "¿Está lejos?",
+            "واش بعيدة؟",
+            "pin"
+          ],
+          [
+            "Está cerca",
+            "قريبة",
+            "pin"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "transport",
+        "ar": "الطوبيس والقطار",
+        "es": "Transporte público",
+        "icon": "bus",
+        "note": "¿A qué hora sale...? للسؤال على وقت الانطلاق. Hasta = حتى.",
+        "items": [
+          [
+            "El autobús",
+            "الطوبيس",
+            "bus"
+          ],
+          [
+            "El tren",
+            "القطار",
+            "train"
+          ],
+          [
+            "La parada",
+            "موقف الطوبيس",
+            "bus"
+          ],
+          [
+            "El billete",
+            "التذكرة",
+            "ticket"
+          ],
+          [
+            "Un billete de ida",
+            "تذكرة ذهاب",
+            "ticket"
+          ],
+          [
+            "Ida y vuelta",
+            "ذهاب وإياب",
+            "ticket"
+          ],
+          [
+            "¿A qué hora sale el tren?",
+            "فوقاش كيخرج القطار؟",
+            "train"
+          ],
+          [
+            "¿Dónde bajo?",
+            "فين نهبط؟",
+            "bus"
+          ],
+          [
+            "¿Va a Tarragona?",
+            "واش كيمشي لطاراغونا؟",
+            "bus"
+          ],
+          [
+            "¿Cuánto tarda?",
+            "شحال كياخد من الوقت؟",
+            "clock"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "travelhelp",
+        "ar": "مشكل فالطريق",
+        "es": "Problemas de viaje",
+        "icon": "pin",
+        "note": "He perdido... ضيعت. No sé... ما عرفتش.",
+        "items": [
+          [
+            "Estoy perdido / perdida",
+            "تلفت",
+            "pin"
+          ],
+          [
+            "He perdido el billete",
+            "ضيعت التذكرة",
+            "ticket"
+          ],
+          [
+            "No sé dónde estoy",
+            "ما عرفتش فين أنا",
+            "pin"
+          ],
+          [
+            "¿Puede enseñármelo en el mapa?",
+            "واش تقدر تورّيه ليا فالخريطة؟",
+            "pin"
+          ],
+          [
+            "¿Hay otro autobús?",
+            "واش كاين طوبيس آخر؟",
+            "bus"
+          ],
+          [
+            "El tren va con retraso",
+            "القطار متأخر",
+            "train"
+          ],
+          [
+            "Necesito un taxi",
+            "محتاج طاكسي",
+            "car"
+          ]
+        ],
+        "dialog": []
+      }
+    ]
+  },
+  {
+    "id": "work",
+    "ar": "الخدمة",
+    "es": "El trabajo",
+    "icon": "work",
+    "lessons": [
+      {
+        "id": "jobs",
+        "ar": "المهن والبحث عن العمل",
+        "es": "Profesiones",
+        "icon": "work",
+        "note": "Busco trabajo = كنقلب على الخدمة. Trabajo de + مهنة.",
+        "items": [
+          [
+            "Busco trabajo",
+            "كنقلب على الخدمة",
+            "work"
+          ],
+          [
+            "Trabajo de camarero",
+            "كنخدم سرفور",
+            "coffee"
+          ],
+          [
+            "Soy cocinero / cocinera",
+            "أنا طباخ / طباخة",
+            "food"
+          ],
+          [
+            "La limpieza",
+            "النظافة",
+            "soap"
+          ],
+          [
+            "La construcción",
+            "البناء",
+            "work"
+          ],
+          [
+            "La agricultura",
+            "الفلاحة",
+            "carrot"
+          ],
+          [
+            "El almacén",
+            "المخزن",
+            "box"
+          ],
+          [
+            "¿Buscan trabajadores?",
+            "واش كتقلبو على خدامة؟",
+            "person"
+          ],
+          [
+            "¿Dónde puedo dejar mi CV?",
+            "فين نقدر نخلي CV ديالي؟",
+            "paper"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "interview",
+        "ar": "مقابلة العمل",
+        "es": "Entrevista",
+        "icon": "person",
+        "note": "Tengo experiencia en + المجال. Puedo + فعل فالمصدر.",
+        "items": [
+          [
+            "Tengo experiencia en limpieza",
+            "عندي تجربة فالنظافة",
+            "soap"
+          ],
+          [
+            "No tengo experiencia, pero aprendo rápido",
+            "ما عنديش تجربة ولكن كنتعلم بسرعة",
+            "person"
+          ],
+          [
+            "Puedo empezar mañana",
+            "نقدر نبدا غدا",
+            "calendar"
+          ],
+          [
+            "Tengo disponibilidad inmediata",
+            "نقدر نبدا دابا",
+            "clock"
+          ],
+          [
+            "¿Cuál es el horario?",
+            "شنو توقيت الخدمة؟",
+            "clock"
+          ],
+          [
+            "¿Cuál es el sueldo?",
+            "شحال الصالير؟",
+            "money"
+          ],
+          [
+            "¿Es jornada completa?",
+            "واش دوام كامل؟",
+            "clock"
+          ],
+          [
+            "¿Hay contrato?",
+            "واش كاين كونطرا؟",
+            "paper"
+          ]
+        ],
+        "dialog": [
+          [
+            "¿Tiene experiencia?",
+            "واش عندك تجربة؟"
+          ],
+          [
+            "Sí, tengo experiencia en limpieza.",
+            "آه عندي تجربة فالنظافة."
+          ],
+          [
+            "¿Puede empezar mañana?",
+            "واش تقدر تبدا غدا؟"
+          ]
+        ]
+      },
+      {
+        "id": "workday",
+        "ar": "التواصل فالخدمة",
+        "es": "En el trabajo",
+        "icon": "work",
+        "note": "Tengo que + فعل = خاصني ندير. He terminado = ساليت.",
+        "items": [
+          [
+            "¿Qué tengo que hacer?",
+            "شنو خاصني ندير؟",
+            "chat"
+          ],
+          [
+            "¿Me puede enseñar?",
+            "واش تقدر توريني؟",
+            "chat"
+          ],
+          [
+            "He terminado",
+            "ساليت",
+            "check"
+          ],
+          [
+            "Necesito guantes",
+            "محتاج القفازات",
+            "work"
+          ],
+          [
+            "No funciona",
+            "ما خدامش",
+            "work"
+          ],
+          [
+            "¿Dónde dejo esto?",
+            "فين نخلي هادي؟",
+            "box"
+          ],
+          [
+            "¿A qué hora salimos?",
+            "مع شحال نخرجو؟",
+            "clock"
+          ],
+          [
+            "Mañana no puedo venir",
+            "غدا ما نقدرش نجي",
+            "calendar"
+          ]
+        ],
+        "dialog": []
+      }
+    ]
+  },
+  {
+    "id": "health",
+    "ar": "الصحة والطبيب",
+    "es": "Salud",
+    "icon": "health",
+    "lessons": [
+      {
+        "id": "body",
+        "ar": "أعضاء الجسم",
+        "es": "El cuerpo",
+        "icon": "person",
+        "note": "Me duele للمفرد، me duelen للجمع.",
+        "items": [
+          [
+            "La cabeza",
+            "الراس",
+            "head"
+          ],
+          [
+            "El brazo",
+            "الدراع",
+            "arm"
+          ],
+          [
+            "La mano",
+            "اليد",
+            "hand"
+          ],
+          [
+            "El pie",
+            "الرجل / القدم",
+            "foot"
+          ],
+          [
+            "La espalda",
+            "الظهر",
+            "person"
+          ],
+          [
+            "El estómago",
+            "المعدة",
+            "person"
+          ],
+          [
+            "La garganta",
+            "الحلق",
+            "head"
+          ],
+          [
+            "Los ojos",
+            "العينين",
+            "head"
+          ],
+          [
+            "Los dientes",
+            "السنان",
+            "head"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "symptoms",
+        "ar": "شرح الأعراض",
+        "es": "Síntomas",
+        "icon": "health",
+        "note": "Tengo + عرض. Desde ayer = من البارح. هاد الدرس لغوي ماشي تشخيص.",
+        "items": [
+          [
+            "Me duele la cabeza",
+            "كيوجعني راسي",
+            "head"
+          ],
+          [
+            "Me duelen los pies",
+            "كيوجعوني رجليا",
+            "foot"
+          ],
+          [
+            "Tengo fiebre",
+            "عندي السخانة",
+            "thermo"
+          ],
+          [
+            "Tengo tos",
+            "عندي الكحة",
+            "health"
+          ],
+          [
+            "Me duele la garganta",
+            "كيوجعني حلقي",
+            "head"
+          ],
+          [
+            "Estoy mareado / mareada",
+            "دايخ / دايخة",
+            "person"
+          ],
+          [
+            "Desde ayer",
+            "من البارح",
+            "calendar"
+          ],
+          [
+            "No me encuentro bien",
+            "ما حاسش براسي مزيان",
+            "health"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "doctor",
+        "ar": "الطبيب والصيدلية",
+        "es": "Médico y farmacia",
+        "icon": "health",
+        "note": "Necesito + اسم أو فعل. فحالة خطر استعجالي اتصل ب 112 فإسبانيا.",
+        "items": [
+          [
+            "Necesito un médico",
+            "محتاج طبيب",
+            "health"
+          ],
+          [
+            "Quiero pedir cita",
+            "بغيت ناخد موعد",
+            "calendar"
+          ],
+          [
+            "La farmacia",
+            "الصيدلية",
+            "health"
+          ],
+          [
+            "Tengo alergia a este medicamento",
+            "عندي حساسية من هاد الدوا",
+            "medicine"
+          ],
+          [
+            "¿Cómo se toma?",
+            "كيفاش كيتاخد؟",
+            "medicine"
+          ],
+          [
+            "¿Cada cuántas horas?",
+            "كل شحال من ساعة؟",
+            "clock"
+          ],
+          [
+            "¿Necesito receta?",
+            "واش خاصني وصفة؟",
+            "paper"
+          ],
+          [
+            "Llame al 112, por favor",
+            "عيط ل 112 عافاك",
+            "phone"
+          ]
+        ],
+        "dialog": []
+      }
+    ]
+  },
+  {
+    "id": "admin",
+    "ar": "الإدارة والوثائق",
+    "es": "Administración",
+    "icon": "paper",
+    "lessons": [
+      {
+        "id": "documents",
+        "ar": "الوثائق والمعلومات",
+        "es": "Documentos",
+        "icon": "paper",
+        "note": "Necesito información = محتاج معلومات. تعلم اللغة هنا بلا افتراض الشروط الإدارية.",
+        "items": [
+          [
+            "El pasaporte",
+            "الباسبور",
+            "paper"
+          ],
+          [
+            "El documento de identidad",
+            "بطاقة الهوية",
+            "card"
+          ],
+          [
+            "El formulario",
+            "الاستمارة",
+            "paper"
+          ],
+          [
+            "Una fotocopia",
+            "فوطوكوبي",
+            "paper"
+          ],
+          [
+            "¿Qué documentos necesito?",
+            "شنو الوثائق اللي خاصني؟",
+            "paper"
+          ],
+          [
+            "¿Dónde firmo?",
+            "فين نوقع؟",
+            "pen"
+          ],
+          [
+            "¿Está bien así?",
+            "واش مزيان هكا؟",
+            "check"
+          ],
+          [
+            "Necesito información",
+            "محتاج معلومات",
+            "chat"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "appointment",
+        "ar": "المواعيد والإدارة",
+        "es": "Citas y trámites",
+        "icon": "calendar",
+        "note": "Pedir cita = ناخد موعد. Cambiar = نبدل. Cancelar = نلغي.",
+        "items": [
+          [
+            "Tengo cita previa",
+            "عندي موعد مسبق",
+            "calendar"
+          ],
+          [
+            "¿Puedo pedir cita?",
+            "واش نقدر ناخد موعد؟",
+            "calendar"
+          ],
+          [
+            "Quiero cambiar la cita",
+            "بغيت نبدل الموعد",
+            "calendar"
+          ],
+          [
+            "¿Dónde tengo que ir?",
+            "فين خاصني نمشي؟",
+            "pin"
+          ],
+          [
+            "¿Cuándo está listo?",
+            "فوقاش غادي يكون واجد؟",
+            "clock"
+          ],
+          [
+            "¿Me puede dar un justificante?",
+            "واش تقدر تعطيني إثبات؟",
+            "paper"
+          ],
+          [
+            "¿Tengo que pagar una tasa?",
+            "واش خاصني نخلص رسوم؟",
+            "money"
+          ],
+          [
+            "Aquí tiene mi pasaporte",
+            "ها هو الباسبور ديالي",
+            "paper"
+          ]
+        ],
+        "dialog": []
+      }
+    ]
+  },
+  {
+    "id": "housing",
+    "ar": "الكراء والسكن",
+    "es": "Vivienda",
+    "icon": "home",
+    "lessons": [
+      {
+        "id": "rent",
+        "ar": "البحث على الكراء",
+        "es": "Buscar alquiler",
+        "icon": "home",
+        "note": "Busco + اسم. ¿Cuánto cuesta al mes? = شحال فالشهر؟",
+        "items": [
+          [
+            "Busco una habitación",
+            "كنقلب على بيت",
+            "bed"
+          ],
+          [
+            "Busco un piso",
+            "كنقلب على شقة",
+            "home"
+          ],
+          [
+            "¿Está disponible?",
+            "واش مازال موجود؟",
+            "home"
+          ],
+          [
+            "¿Cuánto cuesta al mes?",
+            "بشحال فالشهر؟",
+            "money"
+          ],
+          [
+            "¿Los gastos están incluidos?",
+            "واش المصاريف داخلة فالثمن؟",
+            "money"
+          ],
+          [
+            "¿Cuánto es la fianza?",
+            "شحال الضمان؟",
+            "money"
+          ],
+          [
+            "¿Puedo verlo mañana?",
+            "واش نقدر نشوفو غدا؟",
+            "calendar"
+          ],
+          [
+            "¿Hay contrato de alquiler?",
+            "واش كاين عقد كراء؟",
+            "paper"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "repairs",
+        "ar": "مشاكل فالدار",
+        "es": "Averías",
+        "icon": "work",
+        "note": "No funciona = ما خدامش. Hay una fuga = كاين تسرب.",
+        "items": [
+          [
+            "No hay agua caliente",
+            "ما كاينش الما سخون",
+            "water"
+          ],
+          [
+            "No funciona la calefacción",
+            "الشوفاج ما خدامش",
+            "home"
+          ],
+          [
+            "Hay una fuga de agua",
+            "كاين تسرب دالما",
+            "water"
+          ],
+          [
+            "La puerta no cierra",
+            "الباب ما كيتسدش",
+            "door"
+          ],
+          [
+            "Se ha roto la ventana",
+            "الشرجم تهرس",
+            "window"
+          ],
+          [
+            "¿Puede venir a arreglarlo?",
+            "واش تقدر تجي تصلحو؟",
+            "work"
+          ],
+          [
+            "¿Cuándo viene el técnico?",
+            "فوقاش غادي يجي التقني؟",
+            "calendar"
+          ]
+        ],
+        "dialog": []
+      }
+    ]
+  },
+  {
+    "id": "social",
+    "ar": "التواصل مع الناس",
+    "es": "Vida social",
+    "icon": "chat",
+    "lessons": [
+      {
+        "id": "feelings",
+        "ar": "المشاعر والرغبات",
+        "es": "Sentimientos y gustos",
+        "icon": "person",
+        "note": "Estoy لوصف الحالة. Me gusta + مفرد أو فعل، me gustan + جمع.",
+        "items": [
+          [
+            "Estoy contento / contenta",
+            "فرحان / فرحانة",
+            "person"
+          ],
+          [
+            "Estoy cansado / cansada",
+            "عيان / عيانة",
+            "person"
+          ],
+          [
+            "Tengo hambre",
+            "فيّ الجوع",
+            "food"
+          ],
+          [
+            "Tengo sed",
+            "فيّ العطش",
+            "water"
+          ],
+          [
+            "Me gusta el café",
+            "كتعجبني القهوة",
+            "coffee"
+          ],
+          [
+            "Me gustan las manzanas",
+            "كيعجبوني التفاح",
+            "apple"
+          ],
+          [
+            "Quiero aprender español",
+            "بغيت نتعلم الإسبانية",
+            "audio"
+          ],
+          [
+            "Quiero trabajar",
+            "بغيت نخدم",
+            "work"
+          ]
+        ],
+        "dialog": []
+      },
+      {
+        "id": "plans",
+        "ar": "الدعوات والخطط",
+        "es": "Planes e invitaciones",
+        "icon": "calendar",
+        "note": "¿Quieres + فعل؟ دعوة. Vamos a + فعل للتخطيط.",
+        "items": [
+          [
+            "¿Quieres tomar un café?",
+            "واش بغيتي تشرب قهوة؟",
+            "coffee"
+          ],
+          [
+            "¿Qué haces mañana?",
+            "شنو غادي دير غدا؟",
+            "calendar"
+          ],
+          [
+            "Vamos a comer",
+            "يلاه ناكلو",
+            "food"
+          ],
+          [
+            "¿A qué hora quedamos?",
+            "مع شحال نتلاقاو؟",
+            "clock"
+          ],
+          [
+            "Nos vemos a las seis",
+            "نتلاقاو مع الستة",
+            "clock"
+          ],
+          [
+            "Lo siento, no puedo",
+            "سمح لي ما نقدرش",
+            "chat"
+          ],
+          [
+            "Otro día, gracias",
+            "شي نهار آخر شكراً",
+            "calendar"
+          ],
+          [
+            "Hasta mañana",
+            "حتى لغدا",
+            "chat"
+          ]
+        ],
+        "dialog": []
+      }
+    ]
+  }
+]
